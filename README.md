@@ -30,6 +30,6 @@ A simple Django-based web application to manage employee records and display liv
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <>
+git clone <https://github.com/JatinGOT/Exoctica/>
 cd employee_management
 ```
